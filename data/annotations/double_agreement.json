@@ -1,0 +1,54 @@
+{
+  "double_rows": 200,
+  "cohen_kappa": 0.9533333333333334,
+  "agreement_rate": 0.965,
+  "labels": [
+    "OBLIGATION",
+    "PROHIBITION",
+    "PERMISSION",
+    "OTHER"
+  ],
+  "confusion_matrix_first_vs_second": [
+    [
+      49,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      47,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      49,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      48
+    ]
+  ],
+  "first_label_counts": {
+    "PROHIBITION": 50,
+    "OBLIGATION": 50,
+    "OTHER": 50,
+    "PERMISSION": 50
+  },
+  "second_label_counts": {
+    "PROHIBITION": 47,
+    "OBLIGATION": 50,
+    "OTHER": 53,
+    "PERMISSION": 50
+  },
+  "span_exact_match_rate_on_agreed_labels": {
+    "actor": 0.9430051813471503,
+    "deadline": 0.9896373056994818,
+    "penalty": 0.9948186528497409
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pool_rows": 1700,
+  "annotations": 1700,
+  "merged_rows": 1700,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "missing_id_sample": [],
+  "extra_id_sample": [],
+  "label_counts": {
+    "PROHIBITION": 395,
+    "OTHER": 591,
+    "OBLIGATION": 417,
+    "PERMISSION": 297
+  },
+  "confidence_counts": {
+    "high": 1324,
+    "medium": 374,
+    "low": 2
+  },
+  "invalid_spans": {},
+  "problems": []
+}

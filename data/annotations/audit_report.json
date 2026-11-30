@@ -1,0 +1,96 @@
+{
+  "audited_rows": 9,
+  "human_label_counts": {
+    "OTHER": 7,
+    "PERMISSION": 1,
+    "OBLIGATION": 1
+  },
+  "agreement_with_first": 0.0,
+  "agreement_with_second": 0.7777777777777778,
+  "label_changes": 9,
+  "changes": [
+    {
+      "example_id": "874eca5e51a4",
+      "old": "PERMISSION",
+      "new": "OTHER",
+      "first_rationale": "Passive 'могут создаваться' permits establishment of international sports organizations; actor implicit.",
+      "human_notes": "Impersonal могут создаваться; no named actor granted an option",
+      "text": "На территории Республики Казахстан могут создаваться международные физкультурно-спортивные организации, а также филиалы и представительства международных физкультурно-спортивных организаций."
+    },
+    {
+      "example_id": "ac5b97ea0688",
+      "old": "OTHER",
+      "new": "PERMISSION",
+      "first_rationale": "Competence allocation; community members are vested with powers.",
+      "human_notes": "наделяются полномочиями grants authority to named actors; not a duty",
+      "text": "Участники разведывательного сообщества Республики Казахстан, не являющиеся субъектами внешней разведки, наделяются полномочиями по осуществлению мониторинга, анализа, оценки и прогнозирования внешних угроз национальной безопасности, участию"
+    },
+    {
+      "example_id": "d1f366ee7628",
+      "old": "OTHER",
+      "new": "OBLIGATION",
+      "first_rationale": "National Bank designated as depositary; status.",
+      "human_notes": "назначается депозитарием assigns a binding function to Национальный Банк",
+      "text": "Национальный Банк Республики Казахстан назначается в качестве депозитария всех авуаров в национальной валюте Республики Казахстан, а также других активов МВФ, МБРР, МФК, МАР, МАГИ, ЕБРР, АБР, ИБР, АБИИ, ТИФ согласно соответствующим статьям "
+    },
+    {
+      "example_id": "ac95e3b85182",
+      "old": "PROHIBITION",
+      "new": "OTHER",
+      "first_rationale": "Property 'не может быть включено' in the bankruptcy estate.",
+      "human_notes": "Status of property in bankruptcy; no actor forbidden",
+      "text": "Имущество, являющееся предметом договора доверительного управления голосующими акциями (долями участия в уставном капитале) уполномоченной компании согласно настоящему Закону, не может быть включено в имущественную массу при несостоятельнос"
+    },
+    {
+      "example_id": "d08cb6d6ad1a",
+      "old": "PERMISSION",
+      "new": "OTHER",
+      "first_rationale": "Contract may establish additional insurer duties; permission.",
+      "human_notes": "Impersonal могут быть предусмотрены; no named actor given an option",
+      "text": "Договором обязательного страхования ответственности аудиторских организаций могут быть предусмотрены и другие обязанности страхователя, не противоречащие законодательным актам Республики Казахстан."
+    },
+    {
+      "example_id": "2f89572c39d1",
+      "old": "PERMISSION",
+      "new": "OTHER",
+      "first_rationale": "'могут быть включены' lets founders add other lawful terms to the founding agreement.",
+      "human_notes": "Impersonal могут быть включены; no named actor granted an option",
+      "text": "В учредительный договор по согласию учредителей могут быть включены и другие условия, не противоречащие законодательству Республики Казахстан."
+    },
+    {
+      "example_id": "c0bc4d30de16",
+      "old": "OBLIGATION",
+      "new": "OTHER",
+      "first_rationale": "Imperative 'Установить' imposes a duty; actor implicit.",
+      "human_notes": "Budget-table fragment; imperative verb outside sentence",
+      "text": "областных бюджетов и бюджета города Алматы в республиканский бюджет в общей сумме 84154977 тыс. тенге, в том числе: Актюбинской - 3626197 тыс. тенге; Атырауской - 28789886 тыс. тенге; Восточно-Казахстанской - 2459852 тыс. тенге; Западно-Каз"
+    },
+    {
+      "example_id": "5da701d70052",
+      "old": "PROHIBITION",
+      "new": "OTHER",
+      "first_rationale": "Persons who cannot be appointed; no appointing actor is named.",
+      "human_notes": "Eligibility/status rule (не может быть назначено лицо), not conduct",
+      "text": "На должность служащего уполномоченного органа не может быть назначено лицо: 1) признанное судом недееспособным или ограниченно дееспособным; 2) на которое в течение трех лет перед назначением на должность за совершение административного кор"
+    },
+    {
+      "example_id": "fab8b2036160",
+      "old": "PROHIBITION",
+      "new": "OTHER",
+      "first_rationale": "'не может быть' prohibits appointing non-compliant persons.",
+      "human_notes": "Eligibility/status rule (не может быть лицо), not conduct",
+      "text": "Судебным приставом не может быть лицо, не соответствующее требованиям Закона Республики Казахстан \"О государственной службе Республики Казахстан\"."
+    }
+  ],
+  "final_label_counts": {
+    "PROHIBITION": 392,
+    "OTHER": 596,
+    "OBLIGATION": 417,
+    "PERMISSION": 295
+  },
+  "review_status_counts": {
+    "llm": 1500,
+    "double_llm": 191,
+    "human_audited": 9
+  }
+}

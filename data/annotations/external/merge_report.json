@@ -1,0 +1,10 @@
+{
+  "rows": 250,
+  "label_counts": {
+    "OTHER": 156,
+    "PERMISSION": 24,
+    "OBLIGATION": 61,
+    "PROHIBITION": 9
+  },
+  "problems": []
+}

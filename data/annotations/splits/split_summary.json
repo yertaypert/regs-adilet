@@ -1,0 +1,46 @@
+{
+  "train": {
+    "rows": 1191,
+    "documents": 136,
+    "labels": {
+      "PROHIBITION": 275,
+      "OTHER": 418,
+      "OBLIGATION": 292,
+      "PERMISSION": 206
+    },
+    "review_status": {
+      "llm": 1054,
+      "double_llm": 129,
+      "human_audited": 8
+    }
+  },
+  "validation": {
+    "rows": 255,
+    "documents": 29,
+    "labels": {
+      "OTHER": 89,
+      "PROHIBITION": 59,
+      "PERMISSION": 45,
+      "OBLIGATION": 62
+    },
+    "review_status": {
+      "llm": 221,
+      "double_llm": 34
+    }
+  },
+  "test": {
+    "rows": 254,
+    "documents": 29,
+    "labels": {
+      "OBLIGATION": 63,
+      "PROHIBITION": 58,
+      "OTHER": 89,
+      "PERMISSION": 44
+    },
+    "review_status": {
+      "llm": 225,
+      "double_llm": 28,
+      "human_audited": 1
+    }
+  }
+}

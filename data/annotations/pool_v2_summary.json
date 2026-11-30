@@ -1,0 +1,55 @@
+{
+  "input": "data/raw/adiletcodex.jsonl.gz",
+  "language": "rus",
+  "target": 1700,
+  "actual_rows": 1700,
+  "distinct_doc_ids": 194,
+  "excluded_prior_documents": 129,
+  "excluded_prior_example_ids": 250,
+  "candidate_pool_sizes": {
+    "PROHIBITION_CANDIDATE": 873,
+    "OBLIGATION_CANDIDATE": 4218,
+    "PERMISSION_CANDIDATE": 2739,
+    "RANDOM_CONTROL": 15694
+  },
+  "selected_sampling_strata": {
+    "PROHIBITION_CANDIDATE": 420,
+    "RANDOM_CONTROL": 400,
+    "OBLIGATION_CANDIDATE": 460,
+    "PERMISSION_CANDIDATE": 420
+  },
+  "quotas": {
+    "PROHIBITION_CANDIDATE": 420,
+    "OBLIGATION_CANDIDATE": 460,
+    "PERMISSION_CANDIDATE": 420,
+    "RANDOM_CONTROL": 400
+  },
+  "counts": {
+    "article_records_total": 65807,
+    "article_records_language": 22112,
+    "records_excluded_prior_docs": 16323,
+    "paragraphs_seen": 17147,
+    "candidate_sentences_total": 23524
+  },
+  "rejection_reasons": {
+    "table_or_multiline_paragraph": 636,
+    "sentence_too_short": 79,
+    "duplicate_text": 530,
+    "pure_editorial_paragraph": 557,
+    "paragraph_too_long": 65,
+    "sentence_too_long": 34,
+    "empty_paragraph": 2,
+    "numeric_paragraph": 3,
+    "no_cyrillic": 2,
+    "table_or_multiline_sentence": 6,
+    "pure_editorial_sentence": 1
+  },
+  "text_length": {
+    "min": 45,
+    "median": 246,
+    "p95": 935,
+    "max": 1000
+  },
+  "labels_assigned": 0,
+  "note": "candidate_group/candidate_cues are sampling metadata, NOT labels."
+}

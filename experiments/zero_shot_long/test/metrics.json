@@ -1,0 +1,114 @@
+{
+  "examples": 254,
+  "accuracy": 0.31496062992125984,
+  "macro_f1": 0.20685026844303042,
+  "macro_f1_present_classes": 0.20685026844303042,
+  "weighted_f1": 0.2415924644933402,
+  "labels_present": [
+    "OBLIGATION",
+    "OTHER",
+    "PERMISSION",
+    "PROHIBITION"
+  ],
+  "labels_absent": [],
+  "label_counts": {
+    "OBLIGATION": 63,
+    "PROHIBITION": 59,
+    "PERMISSION": 44,
+    "OTHER": 88
+  },
+  "classification_report": {
+    "OBLIGATION": {
+      "precision": 0.288,
+      "recall": 0.5714285714285714,
+      "f1-score": 0.3829787234042553,
+      "support": 63.0
+    },
+    "PROHIBITION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 59.0
+    },
+    "PERMISSION": {
+      "precision": 0.3333333333333333,
+      "recall": 0.022727272727272728,
+      "f1-score": 0.0425531914893617,
+      "support": 44.0
+    },
+    "OTHER": {
+      "precision": 0.3412698412698413,
+      "recall": 0.48863636363636365,
+      "f1-score": 0.40186915887850466,
+      "support": 88.0
+    },
+    "accuracy": 0.31496062992125984,
+    "macro avg": {
+      "precision": 0.24065079365079364,
+      "recall": 0.27069805194805197,
+      "f1-score": 0.20685026844303042,
+      "support": 254.0
+    },
+    "weighted avg": {
+      "precision": 0.247411073615798,
+      "recall": 0.31496062992125984,
+      "f1-score": 0.2415924644933402,
+      "support": 254.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      36,
+      0,
+      1,
+      26
+    ],
+    [
+      19,
+      0,
+      0,
+      40
+    ],
+    [
+      26,
+      0,
+      1,
+      17
+    ],
+    [
+      44,
+      0,
+      1,
+      43
+    ]
+  ],
+  "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "partition": "test",
+  "bootstrap": {
+    "macro_f1": {
+      "mean": 0.20636978319699975,
+      "lower": 0.1675902760213032,
+      "upper": 0.24471830985915494,
+      "n_boot": 1000
+    },
+    "accuracy": {
+      "mean": 0.3150845293863798,
+      "lower": 0.25793650793650796,
+      "upper": 0.375,
+      "n_boot": 1000
+    },
+    "weighted_f1": {
+      "mean": 0.2425842809135546,
+      "lower": 0.196707488790174,
+      "upper": 0.29745016716321643,
+      "n_boot": 1000
+    }
+  },
+  "threshold": 0.65,
+  "label_verbalizations": {
+    "OBLIGATION": "обязанность совершить действие или выполнить требование",
+    "PROHIBITION": "запрет на совершение действия или недопустимость поведения",
+    "PERMISSION": "право, разрешение или возможность совершить действие",
+    "OTHER": "описание, определение, правовое последствие или отсылочная норма без обязанности, запрета или права"
+  }
+}

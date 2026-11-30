@@ -1,0 +1,37 @@
+{
+  "base_model": "cointegrated/rubert-tiny2",
+  "ensemble": "mean softmax over seeds 42, 43, 44",
+  "checkpoints": [
+    {
+      "seed": 42,
+      "path": "models/rubert-tiny2-legal/seed_42",
+      "best_epoch": 8,
+      "best_validation_macro_f1": 0.8664100494608968,
+      "best_validation_accuracy": 0.8627450980392157,
+      "parameters": 29195020,
+      "model_size_bytes": 116786640,
+      "sha256": "4bf32bf20acd0d42a12b9f48c6d029b2a93df4464a66adc86835fd148e3e91ec"
+    },
+    {
+      "seed": 43,
+      "path": "models/rubert-tiny2-legal/seed_43",
+      "best_epoch": 6,
+      "best_validation_macro_f1": 0.8794787550045202,
+      "best_validation_accuracy": 0.8745098039215686,
+      "parameters": 29195020,
+      "model_size_bytes": 116786640,
+      "sha256": "1c6bb572d4845e324c2e3c7835e38dadf63521bbf4681be54642b89c067e5baa"
+    },
+    {
+      "seed": 44,
+      "path": "models/rubert-tiny2-legal/seed_44",
+      "best_epoch": 9,
+      "best_validation_macro_f1": 0.8670699156320942,
+      "best_validation_accuracy": 0.8627450980392157,
+      "parameters": 29195020,
+      "model_size_bytes": 116786640,
+      "sha256": "13ebaef0c54feeffdc247d012d90583f5f6fda79090b437e588e51f8643dfb66"
+    }
+  ],
+  "note": "Weights are git-ignored. Retrain with scripts/08_train_rubert.py --seeds 42 43 44 --learning-rate 2e-5."
+}

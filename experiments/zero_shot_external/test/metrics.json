@@ -1,0 +1,114 @@
+{
+  "examples": 250,
+  "accuracy": 0.328,
+  "macro_f1": 0.2972988843217851,
+  "macro_f1_present_classes": 0.2972988843217851,
+  "weighted_f1": 0.281732941867293,
+  "labels_present": [
+    "OBLIGATION",
+    "OTHER",
+    "PERMISSION",
+    "PROHIBITION"
+  ],
+  "labels_absent": [],
+  "label_counts": {
+    "OBLIGATION": 61,
+    "PROHIBITION": 9,
+    "PERMISSION": 24,
+    "OTHER": 156
+  },
+  "classification_report": {
+    "OBLIGATION": {
+      "precision": 0.263681592039801,
+      "recall": 0.8688524590163934,
+      "f1-score": 0.40458015267175573,
+      "support": 61.0
+    },
+    "PROHIBITION": {
+      "precision": 0.75,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.46153846153846156,
+      "support": 9.0
+    },
+    "PERMISSION": {
+      "precision": 0.16666666666666666,
+      "recall": 0.041666666666666664,
+      "f1-score": 0.06666666666666667,
+      "support": 24.0
+    },
+    "OTHER": {
+      "precision": 0.6410256410256411,
+      "recall": 0.16025641025641027,
+      "f1-score": 0.2564102564102564,
+      "support": 156.0
+    },
+    "accuracy": 0.328,
+    "macro avg": {
+      "precision": 0.4553434749330272,
+      "recall": 0.35102721731820097,
+      "f1-score": 0.2972988843217851,
+      "support": 250.0
+    },
+    "weighted avg": {
+      "precision": 0.5073383084577114,
+      "recall": 0.328,
+      "f1-score": 0.281732941867293,
+      "support": 250.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      53,
+      0,
+      0,
+      8
+    ],
+    [
+      4,
+      3,
+      0,
+      2
+    ],
+    [
+      19,
+      0,
+      1,
+      4
+    ],
+    [
+      125,
+      1,
+      5,
+      25
+    ]
+  ],
+  "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "partition": "test",
+  "bootstrap": {
+    "macro_f1": {
+      "mean": 0.29373553500549604,
+      "lower": 0.18437038002255393,
+      "upper": 0.38788713318788504,
+      "n_boot": 1000
+    },
+    "accuracy": {
+      "mean": 0.329595812348364,
+      "lower": 0.26666666666666666,
+      "upper": 0.39357429718875503,
+      "n_boot": 1000
+    },
+    "weighted_f1": {
+      "mean": 0.2832031103567533,
+      "lower": 0.21730976904534557,
+      "upper": 0.3530236898067492,
+      "n_boot": 1000
+    }
+  },
+  "threshold": 0.45,
+  "label_verbalizations": {
+    "OBLIGATION": "обязанность",
+    "PROHIBITION": "запрет",
+    "PERMISSION": "разрешение",
+    "OTHER": "описание"
+  }
+}

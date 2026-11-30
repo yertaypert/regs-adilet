@@ -1,0 +1,28 @@
+{
+  "model": "cointegrated/rubert-tiny2",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "best_epochs": {
+    "42": 8,
+    "43": 6,
+    "44": 9
+  },
+  "per_seed_validation_macro_f1": {
+    "42": 0.8664100494608968,
+    "43": 0.8794787550045202,
+    "44": 0.8670699156320942
+  },
+  "hyperparameters": {
+    "epochs": 10,
+    "batch_size": 16,
+    "max_length": 256,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.05,
+    "patience": 3
+  },
+  "ensemble": "mean softmax over seeds"
+}

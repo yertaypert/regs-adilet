@@ -1,0 +1,115 @@
+{
+  "examples": 254,
+  "accuracy": 0.4251968503937008,
+  "macro_f1": 0.38379543667884397,
+  "macro_f1_present_classes": 0.38379543667884397,
+  "weighted_f1": 0.4181708668125734,
+  "labels_present": [
+    "OBLIGATION",
+    "OTHER",
+    "PERMISSION",
+    "PROHIBITION"
+  ],
+  "labels_absent": [],
+  "label_counts": {
+    "OBLIGATION": 63,
+    "PROHIBITION": 58,
+    "PERMISSION": 44,
+    "OTHER": 89
+  },
+  "classification_report": {
+    "OBLIGATION": {
+      "precision": 0.2677165354330709,
+      "recall": 0.5396825396825397,
+      "f1-score": 0.35789473684210527,
+      "support": 63.0
+    },
+    "PROHIBITION": {
+      "precision": 0.9230769230769231,
+      "recall": 0.41379310344827586,
+      "f1-score": 0.5714285714285714,
+      "support": 58.0
+    },
+    "PERMISSION": {
+      "precision": 0.2222222222222222,
+      "recall": 0.045454545454545456,
+      "f1-score": 0.07547169811320754,
+      "support": 44.0
+    },
+    "OTHER": {
+      "precision": 0.5217391304347826,
+      "recall": 0.5393258426966292,
+      "f1-score": 0.5303867403314917,
+      "support": 89.0
+    },
+    "accuracy": 0.4251968503937008,
+    "macro avg": {
+      "precision": 0.4836887027917497,
+      "recall": 0.38456400782049754,
+      "f1-score": 0.38379543667884397,
+      "support": 254.0
+    },
+    "weighted avg": {
+      "precision": 0.4984927703040096,
+      "recall": 0.4251968503937008,
+      "f1-score": 0.4181708668125735,
+      "support": 254.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      34,
+      0,
+      1,
+      28
+    ],
+    [
+      25,
+      24,
+      1,
+      8
+    ],
+    [
+      34,
+      0,
+      2,
+      8
+    ],
+    [
+      34,
+      2,
+      5,
+      48
+    ]
+  ],
+  "model": "zero_shot",
+  "partition": "test",
+  "bootstrap": {
+    "macro_f1": {
+      "mean": 0.3820757286445968,
+      "lower": 0.3261598299851638,
+      "upper": 0.437855602490166,
+      "n_boot": 1000
+    },
+    "accuracy": {
+      "mean": 0.42488154369974246,
+      "lower": 0.37448559670781895,
+      "upper": 0.4772727272727273,
+      "n_boot": 1000
+    },
+    "weighted_f1": {
+      "mean": 0.417511235646999,
+      "lower": 0.36482880755608027,
+      "upper": 0.47351464754980477,
+      "n_boot": 1000
+    }
+  },
+  "threshold": 0.36,
+  "decision_rule": "prior_corrected_other_threshold",
+  "train_priors": {
+    "OBLIGATION": 0.24517212426532325,
+    "PROHIBITION": 0.2325776658270361,
+    "PERMISSION": 0.1746431570109152,
+    "OTHER": 0.34760705289672544
+  }
+}

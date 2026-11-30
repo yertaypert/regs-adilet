@@ -1,0 +1,32 @@
+{
+  "rules_vs_zero_shot": {
+    "a_correct_b_wrong": 116,
+    "a_wrong_b_correct": 22,
+    "p_value": 1.2786465900402677e-16
+  },
+  "rules_vs_tfidf": {
+    "a_correct_b_wrong": 38,
+    "a_wrong_b_correct": 36,
+    "p_value": 0.9075606176124987
+  },
+  "rules_vs_rubert": {
+    "a_correct_b_wrong": 8,
+    "a_wrong_b_correct": 29,
+    "p_value": 0.0007528970600105822
+  },
+  "zero_shot_vs_tfidf": {
+    "a_correct_b_wrong": 19,
+    "a_wrong_b_correct": 111,
+    "p_value": 5.322966858469463e-17
+  },
+  "zero_shot_vs_rubert": {
+    "a_correct_b_wrong": 9,
+    "a_wrong_b_correct": 124,
+    "p_value": 5.3820924789250584e-27
+  },
+  "tfidf_vs_rubert": {
+    "a_correct_b_wrong": 18,
+    "a_wrong_b_correct": 41,
+    "p_value": 0.0037937056353716074
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "seeds": [
+    "seed_42",
+    "seed_43",
+    "seed_44"
+  ],
+  "ensemble": "mean softmax over seeds"
+}

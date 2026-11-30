@@ -1,0 +1,10 @@
+{
+  "threshold": 0.03,
+  "decision_rule": "prior_corrected_other_threshold",
+  "train_priors": {
+    "OBLIGATION": 0.24517212426532325,
+    "PROHIBITION": 0.2325776658270361,
+    "PERMISSION": 0.1746431570109152,
+    "OTHER": 0.34760705289672544
+  }
+}

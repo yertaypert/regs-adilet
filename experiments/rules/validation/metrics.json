@@ -1,0 +1,107 @@
+{
+  "examples": 255,
+  "accuracy": 0.792156862745098,
+  "macro_f1": 0.7982505049292206,
+  "macro_f1_present_classes": 0.7982505049292206,
+  "weighted_f1": 0.7881880942943691,
+  "labels_present": [
+    "OBLIGATION",
+    "OTHER",
+    "PERMISSION",
+    "PROHIBITION"
+  ],
+  "labels_absent": [],
+  "label_counts": {
+    "OBLIGATION": 62,
+    "PROHIBITION": 59,
+    "PERMISSION": 45,
+    "OTHER": 89
+  },
+  "classification_report": {
+    "OBLIGATION": {
+      "precision": 0.8,
+      "recall": 0.6451612903225806,
+      "f1-score": 0.7142857142857143,
+      "support": 62.0
+    },
+    "PROHIBITION": {
+      "precision": 0.8235294117647058,
+      "recall": 0.9491525423728814,
+      "f1-score": 0.8818897637795275,
+      "support": 59.0
+    },
+    "PERMISSION": {
+      "precision": 0.8163265306122449,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.851063829787234,
+      "support": 45.0
+    },
+    "OTHER": {
+      "precision": 0.75,
+      "recall": 0.7415730337078652,
+      "f1-score": 0.7457627118644068,
+      "support": 89.0
+    },
+    "accuracy": 0.792156862745098,
+    "macro avg": {
+      "precision": 0.7974639855942377,
+      "recall": 0.806193938823054,
+      "f1-score": 0.7982505049292206,
+      "support": 255.0
+    },
+    "weighted avg": {
+      "precision": 0.7908742320457595,
+      "recall": 0.792156862745098,
+      "f1-score": 0.7881880942943692,
+      "support": 255.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      40,
+      3,
+      0,
+      19
+    ],
+    [
+      3,
+      56,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      40,
+      3
+    ],
+    [
+      7,
+      7,
+      9,
+      66
+    ]
+  ],
+  "model": "rules",
+  "partition": "validation",
+  "bootstrap": {
+    "macro_f1": {
+      "mean": 0.797297454475966,
+      "lower": 0.7469810289680182,
+      "upper": 0.845555200563803,
+      "n_boot": 1000
+    },
+    "accuracy": {
+      "mean": 0.7914742012000684,
+      "lower": 0.7389558232931727,
+      "upper": 0.8416988416988417,
+      "n_boot": 1000
+    },
+    "weighted_f1": {
+      "mean": 0.7876825992675522,
+      "lower": 0.7329317652678805,
+      "upper": 0.8399460819387189,
+      "n_boot": 1000
+    }
+  }
+}

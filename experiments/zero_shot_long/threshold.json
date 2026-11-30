@@ -1,0 +1,5 @@
+{
+  "threshold": 0.65,
+  "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "labels": "long"
+}

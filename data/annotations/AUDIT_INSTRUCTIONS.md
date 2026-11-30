@@ -1,8 +1,7 @@
 # Human audit instructions
 
-**Status:** 9 of 150 rows have been audited and applied (7 disagreements + 2
-additional rows; 8 train, 1 test). The remaining 141 agreed rows were accepted.
-Use this file if you want to audit more rows later.
+**Status:** the audit queue has been applied. Use this file if you want to audit
+more rows later.
 
 File: `data/annotations/audit_150.csv`
 

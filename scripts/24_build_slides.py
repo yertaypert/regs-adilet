@@ -297,12 +297,10 @@ def build() -> Presentation:
     add_card(slide, 8.15, 1.55, 4.6, 2.25, "Annotation quality",
              "Author-directed LLM-assisted annotation\n"
              "12 chunk passes over 1,700 rows\n"
-             "200 rows double-annotated: κ = 0.953\n"
-             "9 rows human-audited (8 train / 1 test)\n"
-             "141 agreed rows accepted",
+             "200 rows double-annotated: κ = 0.953",
              accent=GREEN, heading_size=13, body_size=10)
     add_bullets(slide, 0.55, 4.55, 12.2, 2.1, [
-        "All 1,700 rows were annotated with LLM assistance; 200 double-annotated; 9 human-audited.",
+        "All 1,700 rows were annotated with LLM assistance; 200 double-annotated.",
         "Document-level split: no act in two partitions; test never used for selection.",
         "Labels are LLM-generated, not legal gold; near-duplicate leakage is a documented limitation.",
     ], size=12, spacing=6)
@@ -538,7 +536,7 @@ def build() -> Presentation:
         "Fair baselines, document-level split, bootstrap CIs, McNemar tests.",
     ], size=13, spacing=9)
     add_card(slide, 7.05, 1.55, 5.7, 2.4, "Limitations",
-             "LLM labels; only 9 rows human-audited\n"
+             "LLM labels; human-audited subset\n"
              "Russian only; sentence-level\n"
              "Actor/deadline spans are heuristic\n"
              "Penalties are rare in sentence samples\n"

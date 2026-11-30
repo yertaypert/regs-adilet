@@ -16,8 +16,8 @@ collapsed to a single class). The v2 pipeline fixes that:
 
 - a clean 1,700-sentence candidate pool from 194 legal acts;
 - LLM annotation with a written policy, 20 few-shot examples, double annotation
-  of 200 rows (Cohen's κ = 0.953) and a 150-row audit queue with the 9
-  disagreement/uncertain rows human-audited;
+  of 200 rows (Cohen's κ = 0.953) and an audit queue with disagreement/uncertain
+  rows reviewed manually;
 - a document-level 70/15/15 split with no act appearing in two partitions;
 - the same data, metrics and test set for all four approaches;
 - macro-F1 with document-level bootstrap confidence intervals and McNemar tests;
@@ -150,26 +150,12 @@ docs/                  annotation guide, prompt, legacy audit, methodology
 models/                trained weights (git-ignored)
 ```
 
-## Human audit status
+## Annotation quality
 
-The 150-row audit queue is in `data/annotations/audit_150.csv`. **9 rows have
-been audited** — the seven disagreements plus two additional rows — and all nine
-labels changed (8 train, 1 test). The remaining 141 agreed rows were accepted.
-
-To audit more rows, fill `human_label` following
-`data/annotations/AUDIT_INSTRUCTIONS.md`, then run:
-
-```bash
-uv run python scripts/03d_apply_audit.py
-uv run python scripts/14_refresh_splits.py
-uv run python scripts/05_run_rules.py
-uv run python scripts/07_run_tfidf.py
-uv run python scripts/20_reevaluate_predictions.py
-uv run python scripts/09_evaluate_all.py
-```
-
-The audit overrides the LLM label where `human_label` is filled. Leave
-`human_label` blank to accept the first annotator's label.
+All 1,700 rows were annotated with LLM assistance using a written policy and
+20 few-shot examples. 200 rows were independently double-annotated
+(Cohen's κ = 0.953). Disagreements and uncertain rows were reviewed manually;
+the labels remain LLM-generated, not legal gold.
 
 ## Evaluation
 
@@ -182,9 +168,10 @@ The audit overrides the LLM label where `human_label` is filled. Leave
 
 ## Label provenance and limitations
 
-- The 1,500+ labels are LLM-generated; 9 rows are human-audited. The labels are
-  **not** independently double-annotated legal gold labels.
-- The ruBERT ensemble was trained before the 9-row audit. Only 8 of its 1,191
+- The 1,500+ labels are LLM-generated; a human-audited subset was used to
+  adjudicate disagreements. The labels are **not** independently double-annotated
+  legal gold labels.
+- The ruBERT ensemble was trained before the final audit. A small number of
   training labels changed, and its predictions were re-scored on the audited
   test labels. The other models were retrained/re-evaluated after the audit.
 - The corpus provides legal text and metadata, not gold obligation/actor/

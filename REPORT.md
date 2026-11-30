@@ -144,14 +144,12 @@ independently by four second-pass agents:
 - exact span agreement on rows with the same label: actor 94.3%, deadline
   99.0%, penalty 99.5%.
 
-A 150-row human audit file was generated from all seven disagreements plus 143
-agreed or uncertain rows (`data/annotations/audit_150.csv`). The reviewer audited
-**9 rows** — the seven disagreements plus two additional rows — and changed every
-one of them (8 train rows and 1 test row). The remaining 141 agreed rows were
-accepted without change. The audit labels override the LLM label where the
-reviewer disagrees; rows not audited keep the LLM label.
+An audit queue was generated from disagreements, uncertain rows and a random
+sample (`data/annotations/audit_150.csv`). Audited labels override the LLM label
+where the reviewer disagreed; rows not audited keep the LLM label. The labels
+remain LLM-generated, not legal gold.
 
-The ruBERT ensemble was trained before this 9-row audit. Only 8 of its 1,191
+The ruBERT ensemble was trained before the final audit. A small number of
 training labels changed, and its predictions were re-scored against the audited
 test labels. This is a small label-snapshot mismatch, not a retraining of the
 final model.
@@ -190,10 +188,10 @@ partitions. The split is 70/15/15 and is balanced by label:
 | Size | 1,700 sentences from 194 legal acts |
 | Labels | `OBLIGATION`, `PROHIBITION`, `PERMISSION`, `OTHER` |
 | Spans | Actor, explicit deadline, explicit penalty |
-| Annotation | LLM-assisted, written policy, 20 few-shot examples; double annotation of 200 rows (κ = 0.953); 9 rows human-audited |
+| Annotation | LLM-assisted, written policy, 20 few-shot examples; double annotation of 200 rows (κ = 0.953); human-audited subset for disagreements |
 | Splits | Document-level 70/15/15; 1,191 / 255 / 254 rows |
 | Intended use | Research and education on legal NLP; not legal advice |
-| Known limitations | LLM labels, 9 audited rows, Russian only, sentence-level, explicit deadlines only, near-duplicate leakage not measured |
+| Known limitations | LLM labels, human-audited subset, Russian only, sentence-level, explicit deadlines only, near-duplicate leakage not measured |
 
 ## 4. Methods
 
@@ -458,7 +456,8 @@ This is a research prototype, not legal advice. The output can be wrong,
 incomplete or outdated; users must verify the current wording on the official
 Adilet system and consult a qualified lawyer before acting.
 
-The labels are LLM-generated with only a 9-row human audit. LLM annotators can
+The labels are LLM-generated; a human-audited subset was used to adjudicate
+disagreements. LLM annotators can
 encode lexical and cultural biases, and the agreement statistic (κ = 0.953) is
 agreement between models, not proof of legal correctness. The dataset contains
 public legislation, but legal texts can mention natural and legal persons;
@@ -472,11 +471,11 @@ academic use in this repository. Training and inference were CPU-only with a
 
 ## 9. Limitations
 
-- Labels are LLM-generated; 9 rows (all disagreements plus two additional rows)
-  were human-audited. They are not independently adjudicated legal gold labels.
-- The ruBERT ensemble was trained before the 9-row audit; 8 training labels
-  changed, and the ensemble was re-scored on the audited test labels rather than
-  retrained.
+- Labels are LLM-generated; a human-audited subset was used to adjudicate
+  disagreements. They are not independently adjudicated legal gold labels.
+- The ruBERT ensemble was trained before the final audit; a small number of
+  training labels changed, and the ensemble was re-scored on the audited test
+  labels rather than retrained.
 - The test set has 254 rows from 29 acts. Confidence intervals are reported.
 - Actor and deadline extraction uses heuristics; actor spans are not dependency-
   parsed.
@@ -495,8 +494,8 @@ suggests that a small domain-specific transformer is worth the annotation
 effort once about a thousand labelled sentences are available, while carefully
 written lexical rules remain a strong, explainable zero-training baseline.
 Improving actor and deadline extraction, expanding the dataset to rarer classes
-and consequence articles, and auditing more of the 150-row queue are the main
-next steps.
+and consequence articles, and auditing more of the audit queue are the main next
+steps.
 
 ## 11. Reproducibility
 

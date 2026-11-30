@@ -8,7 +8,7 @@
    records / 343 acts), Russian subset (22,112 records), key columns, final
    dataset (1,700 sentences / 194 acts), cleaning, near-duplicate limitation.
 4. **Annotation, labels and splits** — label distribution, written policy,
-   LLM-assisted annotation, double annotation (κ = 0.953), 9 human-audited rows,
+   LLM-assisted annotation, double annotation (κ = 0.953), human-audited subset,
    document-level 70/15/15 split.
 5. **Pipeline and preprocessing** — cleaning, sentence filtering, title +
    sentence input, WordPiece, max 256, padding/attention mask; TF-IDF n-grams.

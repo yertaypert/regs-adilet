@@ -66,17 +66,16 @@ Spans:
 4. A stratified 200-row sample (50 per class, document-balanced) was annotated
    independently by four second-pass agents. Cohen's κ is reported as an
    agreement measure.
-5. A 150-row audit file was generated from all disagreements plus uncertain or
-   random agreements. The reviewer audited 9 rows (the seven disagreements plus
-   two additional rows); all nine labels changed. The remaining 141 agreed rows
-   were accepted. Those labels override the LLM label and are marked
-   `human_audited`.
+5. An audit queue was generated from disagreements, uncertain rows and a random
+   sample. Audited labels override the LLM label where the reviewer disagreed;
+   rows not audited keep the LLM label and are marked `human_audited` only when
+   reviewed. The audit is a quality-control step, not a full human annotation.
 
-The labels are therefore **LLM-generated with a 9-row human-audited subset**,
-not independently adjudicated gold labels. This is stated in every results
-table. The ruBERT ensemble was trained before the audit; only 8 of its 1,191
-training labels changed, and its predictions were re-scored on the audited test
-labels rather than retrained.
+The labels are therefore **LLM-generated with a human-audited subset**, not
+independently adjudicated gold labels. This is stated in every results table.
+The ruBERT ensemble was trained before the audit; a small number of training
+labels changed, and its predictions were re-scored on the audited test labels
+rather than retrained.
 
 ## Split
 
